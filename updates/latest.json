@@ -1,17 +1,17 @@
 {
-  "version": "0.1.20",
+  "version": "0.1.21",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/whatever-industries/script-it-for-avid-releases/releases/download/v0.1.20/Script-It-for-Avid-Setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdm1PM2lnb0xFclROMWtpL2lTWlZHY1dVVVllbFlycFE1TXFUeFFCeUdVaDV3Yk9ydXE1R1hibEJrQnlUYzZXdVVycHlrMjRKak5yR3cxVkxGTTI5YmZtU3ZhZG1YeUFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjUyNTgwCWZpbGU6U2NyaXB0LUl0LWZvci1BdmlkLVNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4yMApIMVE1UXUxNUFzSkNpL1ZmZFFUVUpXWnVsejRuTzFURkJUY0gzOGV6djlYb0l4RDl5eWxzOGw2YWpkTnF1cXFVNTZzVHc1cmNicmVjakxKQUxKS2NBQT09Cg=="
+      "url": "https://github.com/whatever-industries/script-it-for-avid-releases/releases/download/v0.1.21/Script-It-for-Avid-Setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdm1PM2lnb0xFclMxL0tYYVFMaHRJSXh5MWNvWEg2ZUxZekF5YlVhd2RmUkEvekw1M1NyUENoRXV5akVMQlFUTUt3aVRaOVBRdUNrdjRkMzYxMHhCWDVKSGtydWRrclFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mjc4NjUwCWZpbGU6U2NyaXB0LUl0LWZvci1BdmlkLVNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4yMQo0NXZiUW9YMENQTlBUTExGSHVSczg0MW1iMVJkRWZ4SFlBeFJScG01OU1NTlZBNUJQL0dEYmZvQXRDR0JPRUpMQmlZN05hN1NMU2lqZDdGQnhBUGlCdz09Cg=="
     },
     "darwin-aarch64": {
-      "url": "https://github.com/whatever-industries/script-it-for-avid-releases/releases/download/v0.1.20/Script-It-for-Avid-macOS-Apple-Silicon.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMDRQVk16c2NoNnQ4Q2NrQlBHTmQwNkxHaS9XVC9talk4Z2U4OXlac1IzQWlHcDZwM3JGRHpXNTdUclZuWWFwVDFMOEhHaE5HTlBRWXRRcDA2aTZTRkhBSVlzN1Fmd1FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjUyMzgwCWZpbGU6U2NyaXB0LUl0LWZvci1BdmlkLW1hY09TLUFwcGxlLVNpbGljb24uYXBwLnRhci5negl2ZXJzaW9uOjAuMS4yMApRN0ZRbXQ2Mi94SUQ5cmpYMXBFMUoxUzkwSlNHNStrbWxielFzVzNYYmRHTVFodDU0YXBRbWRCOEVrbnJmSzM5Sy94SHdVSTNZZDBXSlR6dXZMMEREQT09Cg=="
+      "url": "https://github.com/whatever-industries/script-it-for-avid-releases/releases/download/v0.1.21/Script-It-for-Avid-macOS-Apple-Silicon.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMDRQVk16c2NoNnNhUk1uNUo3Vlg3RW93SDZaeXd0VENudE5XNGZMZFlXVnV3MGFuU0habXp5ZzRrYUgwcWZIcUNIZW9qTGUraGk2Mkp4ais0K1RJaUhOTS9RajlpWXc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mjc4NDM2CWZpbGU6U2NyaXB0LUl0LWZvci1BdmlkLW1hY09TLUFwcGxlLVNpbGljb24uYXBwLnRhci5negl2ZXJzaW9uOjAuMS4yMQpzWDNncm0xMHgxNnpPWlhyRjN5YjBsQ1hINmYvMHRNTHBTdjIvaWJYUlppVlhaNlE0aXV0eFdmcHdIZWFFN0lra0tKVmNJZERwbUw0NmVkaFFGdmdCdz09Cg=="
     },
     "darwin-x86_64": {
-      "url": "https://github.com/whatever-industries/script-it-for-avid-releases/releases/download/v0.1.20/Script-It-for-Avid-macOS-Intel.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMDRQVk16c2NoNm1xVXJud1pXZDN2K2p4bjhxWnZWWURrZ3ZsbGQrZUxlSW9rRUpDV3dCZzQ2TEJRU1gvcUdNTGt0V05HbStPVGM2UVlQMDlmWW80VTlBMUNzM2pJSGdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjUyNDQzCWZpbGU6U2NyaXB0LUl0LWZvci1BdmlkLW1hY09TLUludGVsLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuMjAKVEd6S2xKR2RRMUVwckliaGtRbTdOU3hsNmwrU1d0UFFibFNCaERhQUErYSs5N3VHcm1oUExmSWRuLzRZUDVYWjI4NzMxZlJBeGZyM2ZkSEpkRlA2QUE9PQo="
+      "url": "https://github.com/whatever-industries/script-it-for-avid-releases/releases/download/v0.1.21/Script-It-for-Avid-macOS-Intel.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMDRQVk16c2NoNnE5NmY1dXhJRnB6dUViYlc5Tm5RQlZBT1E1T3VyY1F4ZjNMVXgzNzFyTmw2aGY2MG5YdXdEeDA3YklPTzFJTXp6ajE2b2JUWmhuN1EzeVhkQnZjWkFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mjc4NTA1CWZpbGU6U2NyaXB0LUl0LWZvci1BdmlkLW1hY09TLUludGVsLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuMjEKRHh2Ulh4cDBrRWhYRE9IR2lEMk9NWkwrT3JDUG1XaHdBOERuS3ZzOVgxK0hhUlBzblR2ekJSZmxETWp5Zld5OG9sZFo4a2hKeFM3aUV1UnhMcWVJQ2c9PQo="
     }
   }
 }
